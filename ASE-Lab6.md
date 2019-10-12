@@ -24,4 +24,5 @@ The agenda of this assignment is to perform CRUD operations on the customer note
 ![](https://github.com/udayabyreddy/ASE/blob/master/LAB-6/Lab6_YargsModule/SourceCode8.PNG)
 
         
-Output screens:     The link to the document with the code snippet is https://github.com/udayabyreddy/ASE/blob/master/Lab6_YargsModule/SourceCode_Lab6_CRUD_Operations_using_Yargs_Module.docx
+Output screens:     The link to the document with the code snippet is 
+https://github.com/udayabyreddy/ASE/tree/master/LAB-6/Lab6_YargsModule
