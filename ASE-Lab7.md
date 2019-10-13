@@ -12,23 +12,24 @@ Agenda: CRUD operations on customer data using MONGO DB.
 
 ![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot1.jpg)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot2.jpg)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot3.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot2.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot4.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot3.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot5.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot4.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot6.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot5.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot7.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot6.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot8.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot7.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot9.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot8.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot10.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot9.png)
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot11.jpg)
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot10.png)
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-7/Screenshot11.png)
 
