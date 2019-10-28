@@ -34,3 +34,22 @@ We have done the required configurations for components in the app.routing.modul
 
 Step-3:
 We have written below html code for home and login page as below Login.html
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/HomePage.PNG)
+
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/LoginPage.PNG)
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/app_js_1.PNG)
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/app_js_2.PNG)
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/homePage_html.PNG)
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/homePage_ts.PNG)
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/loginPage_html.PNG)
+
+![](https://github.com/udayabyreddy/ASE/blob/master/LAB-8/Lab8_JwtAuthentication/loginPage_ts.PNG)
+
+
