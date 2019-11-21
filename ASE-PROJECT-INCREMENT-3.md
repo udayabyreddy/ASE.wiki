@@ -41,3 +41,6 @@ Code snippet for bar graph method
 
 ![](https://github.com/udayabyreddy/ASE/blob/master/ASE%20Project%20Increment%203/Capture9.PNG)
 
+fire base data
+
+![](https://github.com/udayabyreddy/ASE/blob/master/ASE%20Project%20Increment%203/firebase.PNG)
